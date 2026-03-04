@@ -1,0 +1,27 @@
+{
+  "name": "depclean",
+  "version": "0.1.0",
+  "description": "Detect and fix circular dependencies in TypeScript projects using AI",
+  "type": "module",
+  "bin": {
+    "depclean": "./dist/src/index.js",
+    "depclean-mcp": "./dist/src/mcp.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "@typescript-eslint/typescript-estree": "^8.0.0",
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "fast-glob": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
